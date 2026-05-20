@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Найкраща вчителька біології та хімії</title>
+    <style>
+        /* Загальні стилі у природничих тонах */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f3f7f4; /* Світло-зелений відтінок */
+            color: #2c3e50;
+        }
+
+        .container {
+            width: 85%;
+            max-width: 1100px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        /* Шапка сайту з градієнтом живої природи та науки */
+        header {
+            background: linear-gradient(135deg, #11998e, #38ef7d); /* Смарагдово-зелений градієнт */
+            color: white;
+            padding: 70px 0;
+            text-align: center;
+            border-bottom-left-radius: 30px;
+            border-bottom-right-radius: 30px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.8rem;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+        }
+
+        header p {
+            font-size: 1.3rem;
+            opacity: 0.95;
+            margin-top: 10px;
+            font-weight: 300;
+        }
+
+        .about-section {
+            background: white;
+            padding: 40px;
+            margin: 40px 0;
+            border-radius: 20px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.03);
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .about-image {
+            flex: 1;
+            min-width: 260px;
+            text-align: center;
+        }
+
+        .about-image img {
+            width: 255px;
+            height: 255px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 6px solid #11998e;
+        }
+
+        .about-text {
+            flex: 2;
+            min-width: 300px;
+        }
+
+        .about-text h2 {
+            color: #11998e;
+            margin-top: 0;
+            font-size: 2rem;
+        }
+
+        .subject-tags {
+            margin-top: 15px;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #e3f2fd;
+            color: #0d47a1;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        .tag.bio {
+            background: #e8f5e9;
+            color: #1b5e20;
+        }
+      
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin: 40px 0;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.03);
+            text-align: center;
+            border-top: 5px solid #38ef7d;
+            transition: transform 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .feature-card .icon {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+
+        .feature-card h3 {
+            color: #2c3e50;
+            margin: 10px 0;
+        }
+        .thanks-section {
+            background: linear-gradient(to right, #ffffff, #e8f5e9);
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            margin: 40px 0;
+            border-left: 5px solid #11998e;
+        }
+
+        .thanks-section h2 {
+            color: #11998e;
+        }
+
+        blockquote {
+            font-style: italic;
+            font-size: 1.25rem;
+            color: #455a64;
+            max-width: 850px;
+            margin: 20px auto;
+            line-height: 1.7;
+        }
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: #7f8c8d;
+            font-size: 0.95rem;
+            border-top: 1px solid #e0e0e0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Наталія Василівна</h1>
+            <p>Провідник у дивовижний світ молекул, клітин та хімічних реакцій i природи</p>
+        </div>
+    </header>
+
+    <div class="container">
+
+        <section class="about-section">
+            <div class="about-image">
+                <img src="https://via.placeholder.com/255" alt="Фото вчительки">
+            </div>
+            <div class="about-text">
+                <h2>Майстер наукових чудес ✨</h2>
+                <p>Знайти формулу ідеального уроку? Легко! Розгадати генетичний код гарного настрою? Простіше простого! Наша вчителька доводить, що біологія та хімія — це не
